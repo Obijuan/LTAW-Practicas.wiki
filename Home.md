@@ -1,3 +1,6 @@
+
+
+
 Por hacer:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
@@ -17,6 +20,13 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 * Al menos una tabla
 
 Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica.
+
+# HTML
+
+<details>
+  <summary>Más información</summary>
+  Esta información aparece al desplagarse....
+</details>
 
 # Pruebas
 

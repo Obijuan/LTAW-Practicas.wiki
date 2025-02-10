@@ -6,6 +6,8 @@
 * [TODO](#todo) 
 * [HTML](#html)  
 * [STL](#stl)
+* [Fórmulas](#f%C3%B3rmulas)  
+
 
 # TODO
 Por hacer:

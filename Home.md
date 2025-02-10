@@ -58,6 +58,13 @@ Las imágenes usadas en la documentación de cada prácticas se situarán en la 
 
 <p style="color:red;">A red paragraph.</p> 
 
+ <form>
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname">
+</form> 
+
 # STL
 
 ```stl

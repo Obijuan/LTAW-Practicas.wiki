@@ -120,6 +120,10 @@ solid Mesh
 endsolid Mesh
 ```
 
+# Fórmulas
+
+$F = G \left( \frac{m_1 m_2}{r^2} \right)$  
+
 # Pruebas
 
 ola ke ase... wiki o ke ase!!!

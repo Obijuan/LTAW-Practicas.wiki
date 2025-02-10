@@ -56,9 +56,11 @@ Las imágenes usadas en la documentación de cada prácticas se situarán en la 
   </tr>
 </table> 
 
+<style>
 table, th, td {
   border: 1px solid black;
 }
+</style>
 
 # STL
 
